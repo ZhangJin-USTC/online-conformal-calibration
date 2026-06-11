@@ -1,0 +1,11 @@
+Data set,Rule,Coverage,Width,Rolling cov. gap
+Seattle,Fixed,0.8992,4.8999,0.0107
+Seattle,Adaptive,0.896,4.8612,0.0114
+Phoenix,Fixed,0.8912,4.7049,0.015
+Phoenix,Adaptive,0.8808,4.6324,0.0177
+Jena,Fixed,0.8996,2.4628,0.009
+Jena,Adaptive,0.888,2.3772,0.0143
+Metro,Fixed,0.8936,0.4064,0.0123
+Metro,Adaptive,0.886,0.4146,0.0157
+OPSD,Fixed,0.8862,0.2016,0.0107
+OPSD,Adaptive,0.8862,0.209,0.0104

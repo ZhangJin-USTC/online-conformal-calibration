@@ -1,0 +1,31 @@
+Scenario,Method,Coverage,Width,Rolling gap
+Location shift,Base,0.785,3.2904,0.109
+Location shift,Static-PIT,0.9333,3.6539,0.0349
+Location shift,Rolling-IDR,0.9008,3.2545,0.024
+Location shift,DCP,0.9008,3.2545,0.024
+Location shift,Weighted-DCP,0.9017,3.2637,0.0186
+Location shift,OCC-Fixed,0.8867,3.0777,0.0234
+Location shift,ACI,0.8958,4.2291,0.0118
+Location shift,DtACI,0.8892,4.2027,0.0133
+Location shift,SF-OGD,0.8975,4.2867,0.0091
+Location shift,AgACI,0.8967,4.2522,0.0082
+Gradual,Base,0.9089,3.2904,0.0163
+Gradual,Static-PIT,0.6489,3.6007,0.239
+Gradual,Rolling-IDR,0.8978,2.7695,0.0139
+Gradual,DCP,0.8978,2.7695,0.0139
+Gradual,Weighted-DCP,0.9189,2.9822,0.0201
+Gradual,OCC-Fixed,0.89,2.6823,0.011
+Gradual,ACI,0.9044,3.3127,0.0142
+Gradual,DtACI,0.9011,3.2891,0.013
+Gradual,SF-OGD,0.9011,3.2607,0.0127
+Gradual,AgACI,0.9067,3.3182,0.0113
+Bursty,Base,0.8767,3.2904,0.0584
+Bursty,Static-PIT,0.91,3.7251,0.0487
+Bursty,Rolling-IDR,0.8789,2.9718,0.0238
+Bursty,DCP,0.8789,2.9718,0.0238
+Bursty,Weighted-DCP,0.9078,3.5311,0.0215
+Bursty,OCC-Fixed,0.8933,3.0421,0.0132
+Bursty,ACI,0.9111,3.6999,0.0377
+Bursty,DtACI,0.9033,3.5377,0.026
+Bursty,SF-OGD,0.91,3.6582,0.034
+Bursty,AgACI,0.9156,3.6315,0.0296

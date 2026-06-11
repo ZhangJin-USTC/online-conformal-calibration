@@ -1,0 +1,10 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+requests
+jupyter
+nbformat
+nbconvert
+

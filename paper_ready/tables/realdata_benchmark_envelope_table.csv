@@ -1,0 +1,21 @@
+Data set,Benchmark row,Method,Coverage,Width,Rolling cov. gap
+Seattle,OCC-Fixed,OCC-Fixed,0.8992,4.8999,0.0107
+Seattle,OCC-Adaptive,OCC-Adaptive,0.896,4.8612,0.0114
+Seattle,Best distributional baseline,Weighted-DCP,0.8968,4.8339,0.0092
+Seattle,Best scalar baseline,ACI,0.9044,4.9623,0.0126
+Phoenix,OCC-Fixed,OCC-Fixed,0.8912,4.7049,0.015
+Phoenix,OCC-Adaptive,OCC-Adaptive,0.8808,4.6324,0.0177
+Phoenix,Best distributional baseline,Base,0.8752,4.6021,0.0339
+Phoenix,Best scalar baseline,SF-OGD,0.8904,4.7445,0.0163
+Jena,OCC-Fixed,OCC-Fixed,0.8996,2.4628,0.009
+Jena,OCC-Adaptive,OCC-Adaptive,0.888,2.3772,0.0143
+Jena,Best distributional baseline,Base,0.8796,2.2466,0.0243
+Jena,Best scalar baseline,DtACI,0.8944,2.3353,0.0093
+Metro,OCC-Fixed,OCC-Fixed,0.8936,0.4064,0.0123
+Metro,OCC-Adaptive,OCC-Adaptive,0.886,0.4146,0.0157
+Metro,Best distributional baseline,Rolling-IDR,0.8932,0.4006,0.015
+Metro,Best scalar baseline,AgACI,0.9048,0.4185,0.0094
+OPSD,OCC-Fixed,OCC-Fixed,0.8862,0.2016,0.0107
+OPSD,OCC-Adaptive,OCC-Adaptive,0.8862,0.209,0.0104
+OPSD,Best distributional baseline,Rolling-IDR,0.8882,0.2045,0.0108
+OPSD,Best scalar baseline,DtACI,0.8943,0.2367,0.0094
